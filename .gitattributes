@@ -1,0 +1,2 @@
+samples/*.RAF filter=lfs diff=lfs merge=lfs -text
+samples/*.JPG filter=lfs diff=lfs merge=lfs -text
